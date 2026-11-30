@@ -29,7 +29,13 @@
 
 ## 🎬 시연
 
-현재 저장소에는 시연 GIF·스크린샷·온라인 배포 주소를 포함하지 않습니다. 포트폴리오 자료는 별도로 제공할 예정입니다.
+| 홈 | 가치 랭킹 |
+|---|---|
+| ![홈](docs/images/screen-home.png) | ![가치 랭킹](docs/images/screen-rankings.png) |
+| **선수 상세** | **선수 비교** |
+| ![선수 상세](docs/images/screen-player.png) | ![선수 비교](docs/images/screen-compare.png) |
+
+> 온라인 배포 주소는 현재 제공하지 않습니다. 화면은 로컬 실행 기준입니다.
 
 ## 🧰 기술 스택
 
@@ -147,12 +153,12 @@ ERD 이미지는 현재 첨부하지 않았으며, 위 문서의 Mermaid 설계�
 
 | 화면 | 설명 | 스크린샷 |
 |---|---|---|
-| 홈 / | KBO 경기 일정·결과와 현재 가치 랭킹 | 미첨부 |
+| 홈 / | KBO 경기 일정·결과와 현재 가치 랭킹 | [보기](docs/images/screen-home.png) |
 | 선수 검색 /players | 이름·역할·시즌·팀 검색 | 미첨부 |
-| 선수 상세 /players/{id} | 기록·예측·성장곡선·전성기·유사 선수 | 미첨부 |
-| 조건 검색 /discover | OPS·OBP·SLG·홈런·ERA·탈삼진 조건 탐색 | 미첨부 |
-| 가치 랭킹 /rankings | 시즌·역할·팀별 AI 랭킹 | 미첨부 |
-| 선수 비교 /compare | 두 선수 Radar·Line Chart 비교 | 미첨부 |
+| 선수 상세 /players/{id} | 기록·예측·성장곡선·전성기·유사 선수 | [보기](docs/images/screen-player.png) |
+| 조건 검색 /discover | OPS·OBP·SLG·홈런·ERA·탈삼진 조건 탐색 | [보기](docs/images/screen-discover.png) |
+| 가치 랭킹 /rankings | 시즌·역할·팀별 AI 랭킹 | [보기](docs/images/screen-rankings.png) |
+| 선수 비교 /compare | 두 선수 Radar·Line Chart 비교 | [보기](docs/images/screen-compare.png) |
 | 구단 정보 /teams | 구단·로스터·전적·일정 | 별도 제공 |
 | 경기 예측 /games/{game_id}/prediction | 승리 확률·예상 스코어·팀 지표·선발투수 분석 | 별도 제공 |
 
