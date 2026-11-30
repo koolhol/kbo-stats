@@ -56,3 +56,22 @@ def test_parse_batting_appearances_includes_zero_plate_appearance_games() -> Non
     assert rows[1].game_average is None
     assert rows[1].plate_appearances == 0
     assert rows[1].season_average == 0.4
+
+
+def test_parse_batting_appearances_accepts_dash_season_average() -> None:
+    # 시즌 첫 출장에서 타수가 없으면 KBO 원본은 시즌 AVG 칸을 '-'로 보낸다.
+    page = """
+    <table>
+      <tr>
+        <td>03.28</td><td>KT</td><td>-</td><td>1</td><td>0</td><td>0</td>
+        <td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+        <td>1</td><td>0</td><td>0</td><td>0</td><td>-</td>
+      </tr>
+    </table>
+    """
+
+    rows = parse_batting_appearances(page, 2026)
+
+    assert len(rows) == 1
+    assert rows[0].walks == 1
+    assert rows[0].season_average == 0.0

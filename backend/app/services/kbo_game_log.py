@@ -174,7 +174,8 @@ def parse_batting_appearances(page: str, season: int) -> list[BattingAppearance]
                 hit_by_pitch=int(cells[14]),
                 strikeouts=int(cells[15]),
                 grounded_into_double_play=int(cells[16]),
-                season_average=float(cells[17]),
+                # 시즌 AVG는 아래에서 누적 계산으로 다시 채운다. 타수가 없으면 원본이 '-'로 온다.
+                season_average=0.0 if cells[17] == "-" else float(cells[17]),
             )
         )
     # KBO 응답의 시즌 AVG는 시즌 통계 snapshot과 갱신 시점이 다를 수 있다.
